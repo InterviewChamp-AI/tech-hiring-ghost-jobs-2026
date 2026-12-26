@@ -1,0 +1,18 @@
+{
+  "title": "Tech Hiring & Ghost Jobs Open Dataset (2026)",
+  "id": "interviewchamp/tech-hiring-ghost-jobs-2026",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "subtitle": "25,608 ATS job postings, 1,681 companies: survival curves, remote close rates & pay gaps",
+  "description": "Aggregate labor-market dataset from InterviewChamp.AI (June 20 – October 22, 2026). Includes censoring-proof 7/30/60-day job-posting survival horizons, work-model pay disclosure rates, 16 tech skills with median compensation bands, and 11 US metros ranked by distinct employers. Full report: https://interviewchamp.ai/tech-hiring-report | Free Ghost Job Risk Checker: https://interviewchamp.ai/tools/ghost-job-detector",
+  "keywords": [
+    "employment",
+    "jobs and careers",
+    "economics",
+    "technology",
+    "business"
+  ]
+}

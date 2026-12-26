@@ -1,0 +1,34 @@
+{
+  "title": "Tech Hiring & Ghost Jobs Open Dataset (2026): 25,608 Postings Across 1,681 Companies",
+  "description": "Aggregate, censoring-proof survival horizons (7, 30, 60 days), remote vs on-site close rates, pay-disclosure gaps, skills demand, and metro employer breadth tracked from June 20, 2026 to October 22, 2026 across public Greenhouse, Ashby, and Lever ATS feeds. Interactive report: https://interviewchamp.ai/tech-hiring-report | Free Ghost Job Risk Checker: https://interviewchamp.ai/tools/ghost-job-detector",
+  "upload_type": "dataset",
+  "publication_date": "2026-10-22",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "InterviewChamp.AI Team",
+      "affiliation": "InterviewChamp.AI"
+    }
+  ],
+  "keywords": [
+    "tech hiring",
+    "ghost jobs",
+    "labor market",
+    "survival analysis",
+    "salary transparency",
+    "remote work"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://interviewchamp.ai/tech-hiring-report",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://interviewchamp.ai/tools/ghost-job-detector",
+      "relation": "isReferencedBy",
+      "resource_type": "software"
+    }
+  ]
+}

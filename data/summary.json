@@ -1,0 +1,51 @@
+{
+  "dataset": "tech-hiring-ghost-jobs-2026",
+  "version": "1.0.0",
+  "generated_at": "2026-10-22T22:44:28Z",
+  "window_start": "2026-06-20",
+  "window_end": "2026-10-22",
+  "author": "InterviewChamp.AI Team",
+  "license": "MIT",
+  "citation_sentence": "InterviewChamp.AI tracked 25,608 tech job postings from 1,681 companies between June 20, 2026 and October 22, 2026. Of the 5,783 postings we first saw at least 60 days earlier, 14.2% were gone within a week, 34.1% within 30 days and 52.8% within 60 days, so 47.2% were still open after 60 days.",
+  "source_url": "https://interviewchamp.ai/tech-hiring-report",
+  "tool_url": "https://interviewchamp.ai/tools/ghost-job-detector",
+  "totals": {
+    "postings": 25608,
+    "companies": 1681,
+    "live": 11459,
+    "closed": 14149
+  },
+  "sources": [
+    { "name": "greenhouse", "postings": 13897 },
+    { "name": "ashby", "postings": 7332 },
+    { "name": "lever", "postings": 4379 }
+  ],
+  "lifespan": {
+    "cohort": 5783,
+    "cohort_from": "2026-06-20",
+    "cohort_to": "2026-08-23",
+    "excluded_postings": 13121,
+    "horizons": [
+      { "days": 7, "gone": 822, "gone_pct": 14.2, "open_pct": 85.8 },
+      { "days": 30, "gone": 1974, "gone_pct": 34.1, "open_pct": 65.9 },
+      { "days": 60, "gone": 3054, "gone_pct": 52.8, "open_pct": 47.2 }
+    ],
+    "employers": {
+      "tracked": 1681,
+      "open_over_days": 60,
+      "open_over": 945,
+      "open_over_pct": 56.2
+    }
+  },
+  "work_model": [
+    { "name": "on_site", "postings": 18530, "pct": 72.4, "salary_disclosed_pct": 67.0 },
+    { "name": "remote", "postings": 5997, "pct": 23.4, "salary_disclosed_pct": 48.1 },
+    { "name": "hybrid", "postings": 1081, "pct": 4.2, "salary_disclosed_pct": 67.1 }
+  ],
+  "salary": {
+    "any_figure_pct": 62.6,
+    "full_band_pct": 53.1,
+    "median_min_usd": 135000,
+    "median_max_usd": 185000
+  }
+}
